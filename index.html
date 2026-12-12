@@ -75,7 +75,7 @@
       font-size: .925rem;
     }
 
-    main > h2 {
+    main h2 {
       padding-block: .8rem;
       border-block-start: 2px solid var(--accent);
       border-block-end: 1px solid var(--rule);
@@ -99,8 +99,22 @@
     article p { color: var(--secondary); }
     article .links { margin-block-start: .25rem; }
 
+    main section { margin-block-start: 2rem; }
+
+    .repository-list { margin: 0; padding: 0; list-style: none; }
+
+    .repository-list li {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+      gap: .25rem 1.5rem;
+      padding-block: .7rem;
+      border-block-end: 1px solid var(--rule);
+    }
+
+    .repository-list p { color: var(--secondary); }
+
     @media (max-width: 39rem) {
-      article { grid-template-columns: 1fr; }
+      article, .repository-list li { grid-template-columns: 1fr; }
     }
   </style>
 </head>
@@ -112,6 +126,7 @@
       <a href="https://www.francoispachet.fr/">Personal website</a>
       <a href="https://www.francoispachet.fr/projects/">All research projects</a>
       <a href="https://github.com/fpachet">GitHub profile</a>
+      <a href="https://github.com/fpachet?tab=repositories">All repositories</a>
     </nav>
   </header>
 
@@ -148,7 +163,8 @@
         <p>Play a phrase and hear the system answer in a style it learns from your playing.</p>
         <div class="links">
           <a href="https://huggingface.co/spaces/pachet/continuator_front">Try the Continuator</a>
-          <a href="https://github.com/fpachet/continuator">Continuator code</a>
+          <a href="https://github.com/fpachet/continuator">Python</a>
+          <a href="https://github.com/fpachet/continuator_front">Web interface</a>
         </div>
       </div>
     </article>
@@ -163,6 +179,32 @@
         </div>
       </div>
     </article>
+
+    <section aria-labelledby="more-code">
+      <h2 id="more-code">More research code</h2>
+      <ul class="repository-list" role="list">
+        <li>
+          <a href="https://github.com/fpachet/max_entropy_music">Maximum Entropy Melody Generator</a>
+          <p>Model melodic style and generate new melodies from examples.</p>
+        </li>
+        <li>
+          <a href="https://github.com/fpachet/skip_markov">Skip Markov Models</a>
+          <p>Explore sequence models that use nonadjacent context for music and text.</p>
+        </li>
+        <li>
+          <a href="https://github.com/fpachet/harmonic-am-gallery">Harmonic Voice-Leading Gallery</a>
+          <p>Hear results from harmonic voice-leading searches in the <a href="https://fpachet.github.io/harmonic-am-gallery/">playable gallery</a>.</p>
+        </li>
+        <li>
+          <a href="https://github.com/fpachet/snarky">Snarky</a>
+          <p>Combine symbolic inference, constraint solving, and optimization.</p>
+        </li>
+        <li>
+          <a href="https://github.com/fpachet/register-hubness-code">Register Mismatch and Hubness</a>
+          <p>Explore code and data on how casual queries and formal documents interact in dense retrieval.</p>
+        </li>
+      </ul>
+    </section>
   </main>
 </body>
 </html>
