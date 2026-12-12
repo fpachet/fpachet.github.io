@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Code and live demos by François Pachet, including Markov Constraints, MusicSpace, the Continuator, and Gesualdo Reductions.">
+  <link rel="canonical" href="https://fpachet.github.io/">
+  <title>François Pachet · Code &amp; Demos</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --paper: #f9f8f3;
+      --ink: #1c2320;
+      --secondary: #4a544d;
+      --accent: #205a4a;
+      --rule: #cdd4ca;
+      font: 100%/1.6 system-ui, sans-serif;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #19201d;
+        --ink: #f4f3ea;
+        --secondary: #c1ccc4;
+        --accent: #a4d5be;
+        --rule: #46564d;
+      }
+    }
+
+    body {
+      box-sizing: border-box;
+      max-inline-size: 58rem;
+      margin: 0 auto;
+      padding: clamp(1.25rem, 5vw, 4rem);
+      background: var(--paper);
+      color: var(--ink);
+    }
+
+    header {
+      padding-block: clamp(1rem, 3.5vw, 2.5rem) 2.25rem;
+    }
+
+    h1, h2, p { margin: 0; }
+
+    h1 {
+      font: 400 clamp(2.5rem, 8vw, 5.25rem)/1.02 Georgia, serif;
+      letter-spacing: -.055em;
+    }
+
+    header p { margin-block: 0.9rem 0.8rem; }
+
+    a {
+      color: var(--accent);
+      text-underline-offset: .22em;
+      text-decoration-thickness: .075em;
+    }
+
+    a:hover { text-decoration-thickness: .14em; }
+
+    a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 4px;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      column-gap: 1.15rem;
+    }
+
+    .links a {
+      display: inline-flex;
+      align-items: center;
+      min-block-size: 2rem;
+      font-size: .925rem;
+    }
+
+    main > h2 {
+      padding-block: .8rem;
+      border-block-start: 2px solid var(--accent);
+      border-block-end: 1px solid var(--rule);
+      font-size: .925rem;
+      font-weight: 650;
+    }
+
+    article {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+      gap: .25rem 1.5rem;
+      padding-block: 1.2rem;
+      border-block-end: 1px solid var(--rule);
+    }
+
+    article h3 {
+      margin: 0;
+      font: 400 1.4rem/1.25 Georgia, serif;
+    }
+
+    article p { color: var(--secondary); }
+    article .links { margin-block-start: .25rem; }
+
+    @media (max-width: 39rem) {
+      article { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>François Pachet</h1>
+    <p>I build tools for musical interaction and generation under constraints.</p>
+    <nav class="links" aria-label="More about François Pachet">
+      <a href="https://www.francoispachet.fr/">Personal website</a>
+      <a href="https://www.francoispachet.fr/projects/">All research projects</a>
+      <a href="https://github.com/fpachet">GitHub profile</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Code &amp; demos</h2>
+
+    <article>
+      <h3>Markov Constraints</h3>
+      <div>
+        <p>Train a model and generate sequences that satisfy rules you specify.</p>
+        <div class="links">
+          <a href="https://fpachet.github.io/vo_bp_regular_ts/">Open playground</a>
+          <a href="https://github.com/fpachet/vo_bp_regular_ts">TypeScript</a>
+          <a href="https://github.com/fpachet/vo-regular-bp">Python</a>
+          <a href="https://www.francoispachet.fr/publications/exact-regular-constrained-sampling-for-variable-order-markov-generation/">Paper</a>
+        </div>
+      </div>
+    </article>
+
+    <article>
+      <h3>MusicSpace</h3>
+      <div>
+        <p>Move sound sources and hear how their spatial constraints shape the mix.</p>
+        <div class="links">
+          <a href="https://fpachet.github.io/musicspace/">Try MusicSpace</a>
+          <a href="https://github.com/fpachet/musicspace">MusicSpace code</a>
+        </div>
+      </div>
+    </article>
+
+    <article>
+      <h3>The Continuator</h3>
+      <div>
+        <p>Play a phrase and hear the system answer in a style it learns from your playing.</p>
+        <div class="links">
+          <a href="https://huggingface.co/spaces/pachet/continuator_front">Try the Continuator</a>
+          <a href="https://github.com/fpachet/continuator">Continuator code</a>
+        </div>
+      </div>
+    </article>
+
+    <article>
+      <h3>Gesualdo Reductions</h3>
+      <div>
+        <p>Turn vocal polyphony into playable string quartet scores and hear the New Cretan Quartet perform them.</p>
+        <div class="links">
+          <a href="https://www.francoispachet.fr/gesualdo-reductions/">Watch the performance</a>
+          <a href="https://github.com/fpachet/gesualdo">Code and scores</a>
+        </div>
+      </div>
+    </article>
+  </main>
+</body>
+</html>
